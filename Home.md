@@ -12,5 +12,9 @@
 - dxjruby jar
   - [Releases](https://github.com/sonota88/dxjruby/releases) から `dxjruby-{version}.jar` をダウンロード
   - DXJRuby のルート（ `dxjruby` コマンドがあるフォルダ）に置く
-- oggdec（Ogg Vorbis を再生する場合は必要）
+
+以下は必須ではないもの:
+
+- oggdec
+  - Ogg Vorbis を再生する場合は必要
   - Ubuntu 24.04 の場合は `apt install vorbis-tools`
