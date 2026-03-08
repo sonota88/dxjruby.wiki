@@ -5,7 +5,7 @@
   - `bin/` にパスを通すか、または環境変数 `JAVA_HOME` を設定する
 - DXJRuby
   - [Releases](https://github.com/sonota88/dxjruby/releases) から
-    Source code（zip または tar.gz）をダウンロードして展開
+    Source code（tar.gz または zip）をダウンロードして展開
 - JRuby
   - [JRuby のダウンロードページ](https://www.jruby.org/download) から
     JRuby {ver} Binary（.tar.gz または .zip）をダウンロードして展開
