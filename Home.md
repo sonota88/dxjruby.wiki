@@ -9,6 +9,7 @@
 - JRuby
   - [JRuby のダウンロードページ](https://www.jruby.org/download) から
     JRuby {ver} Binary（.tar.gz または .zip）をダウンロードして展開
+  - DXJRuby のルート（ `dxjruby` コマンドがあるフォルダ）に置く
 - dxjruby jar
   - [Releases](https://github.com/sonota88/dxjruby/releases) から `dxjruby-{version}.jar` をダウンロード
   - DXJRuby のルート（ `dxjruby` コマンドがあるフォルダ）に置く
