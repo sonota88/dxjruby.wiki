@@ -1,1 +1,14 @@
-Welcome to the dxjruby wiki!
+# インストール
+
+- Java 21
+  - [JREとJRubyのインストール（2025年）](https://qiita.com/sonota88/items/18620d1b50122006dbb2) を参照
+- DXJRuby
+  - [Releases](https://github.com/sonota88/dxjruby/releases) から Source code をダウンロードして展開
+- JRuby
+  - [JRuby のダウンロードページ](https://www.jruby.org/download) から JRuby {ver} Binary（.tar.gz または .zip）
+    をダウンロードして展開
+- dxjruby-*.jar
+  - [Releases](https://github.com/sonota88/dxjruby/releases) から `dxjruby-{version}.jar` をダウンロード
+  - DXJRuby のルート（ `dxjruby` コマンドと同じ場所）に置く
+- oggdec（Ogg Vorbis を再生する場合は必要）
+  - Ubuntu 24.04 の場合は `apt install vorbis-tools`
